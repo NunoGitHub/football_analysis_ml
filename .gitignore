@@ -1,0 +1,5 @@
+/footballDataset/
+
+*.pt
+
+/runs/detect/
